@@ -35,25 +35,25 @@ finalForm.addEventListener("submit", function (e) {
     emailjs.sendForm(
         "service_5jjwa0k",
         "template_plbgiem",
-        this 
+        this
     )
-    .then(() => {
-        status.innerHTML = "Message sent successfully ✅";
-        status.className = "success";
+        .then(() => {
+            status.innerHTML = "Message sent successfully ✅";
+            status.className = "success";
 
-        finalForm.reset();
-        lastSentTime = new Date().getTime();
-    })
-    .catch((error) => {
-        console.log(error);
-        status.innerHTML = "Failed ❌";
-        status.className = "error";
-    })
-    .finally(() => {
-        isSending = false;
-        finalBtn.disabled = false;
-        finalBtn.innerText = "Submit";
-    });
+            finalForm.reset();
+            lastSentTime = new Date().getTime();
+        })
+        .catch((error) => {
+            console.log(error);
+            status.innerHTML = "Failed ❌";
+            status.className = "error";
+        })
+        .finally(() => {
+            isSending = false;
+            finalBtn.disabled = false;
+            finalBtn.innerText = "Submit";
+        });
 });
 
 
@@ -77,13 +77,13 @@ window.onscroll = () => {
         let id = sec.getAttribute('id');
 
         if (top >= offset && top < offset + height) {
-            
+
             navLinks.forEach(links => {
                 links.classList.remove('active');
                 let targetLink = document.querySelector('header nav a[href*=' + id + ']');
-                if(targetLink) targetLink.classList.add('active');
+                if (targetLink) targetLink.classList.add('active');
             });
-            
+
             sec.classList.add('show-animate');
         } else {
             sec.classList.remove('show-animate');
