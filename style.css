@@ -12,10 +12,12 @@
 }
 
 :root {
-    --bg-color: #1A202C;
-    --second-bg-color: #2D3748;
-    --text-color: #EDF2F7;
-    --main-color: #F59E0B;
+    --bg-color: #0A0A0B;
+    --second-bg-color: #151518;
+    --text-color: #F4F4F5;
+    --main-color: #F5A623;
+    --muted-color: #A1A1AA;
+    --border-color: #27272A;
 }
 
 html {
@@ -733,7 +735,7 @@ span {
 }
 
 .skills-column:nth-child(1) .skills-content .progress:nth-child(2) .bar span {
-    width: 85%;
+    width: 75%;
 }
 
 .skills-column:nth-child(1) .skills-content .progress:nth-child(3) .bar span {
@@ -742,6 +744,10 @@ span {
 
 .skills-column:nth-child(1) .skills-content .progress:nth-child(4) .bar span {
     width: 70%;
+}
+
+.skills-column:nth-child(1) .skills-content .progress:nth-child(5) .bar span {
+    width: 65%;
 }
 
 .skills-right {
